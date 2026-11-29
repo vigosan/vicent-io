@@ -20,7 +20,7 @@ export const projects: Project[] = [
   {
     slug: "tracklist",
     name: "Tracklist",
-    url: "https://github.com/vigosan/tracklist",
+    url: "https://tracklist.vicent.io",
     year: 2026,
     stack: ["Python", "yt-dlp", "FFmpeg", "Shazam", "YouTube Data API"],
     description:
